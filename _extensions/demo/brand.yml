@@ -1,0 +1,11 @@
+meta:
+  name: demo
+    
+typography:
+  base:
+    family: Aptos
+    size: 12pt
+  headings:
+    family: Montserrat
+    weight: bold
+    color: red
